@@ -1,6 +1,6 @@
-# 🗜️ Comprimir PDF Online Gratis — Reducir Tamaño PDF
+# PDF Compress — Free Online Tool
 
-**Free PDF Compressor.** Reduce PDF file size by stripping all document metadata (author, title, producer, dates) and recompressing the internal structure with PDF object streams. No image quality loss. No sign-up, no ads, 100% client-side.
+**PDF Compress.** Reduce PDF size by removing metadata and optimizing structure. No quality loss. No sign-up, no ads, 100% client-side.
 
 🌐 **Demo en vivo / Live demo:** [miguelacm.es/tools/pdf-compress](https://miguelacm.es/tools/pdf-compress)
 
@@ -13,14 +13,9 @@
 
 ## ✨ Features
 
-- 🗑️ **Eliminación de metadatos / Metadata strip:** Removes title, author, subject, keywords, producer, creator, creation date and modification date
-- ⚙️ **Object streams / Object stream compression:** Resaves with `useObjectStreams: true` for tighter internal encoding
-- 📊 **Reporte de reducción / Size report:** Shows original size, compressed size and percentage reduction
-- 🔍 **Transparencia / Transparency:** Lists exactly what is done before you click compress
-- ✅ **Sin pérdida / No quality loss:** Images and text pixels are untouched
-- ⚠️ **Diagnóstico / Diagnosis:** Warns when the PDF was already well-optimized
-- 🔒 **Sin servidor / Zero server:** All processing via pdf-lib — your file never leaves your device
-- 📦 **Embebible / Embeddable:** Use as iframe on any website
+- **🗜️ Lighter PDFs:** Strips metadata and rebuilds the document structure to cut file size.
+- **✨ No quality loss:** Pages keep their original content — only overhead is removed.
+- **🔒 100% private:** PDFs are processed locally with pdf-lib and pdf.js.
 
 ---
 
@@ -39,13 +34,12 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ```env
 NEXT_PUBLIC_SITE_URL=https://miguelacm.es/tools/pdf-compress
+NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/pdf-compress
 ```
 
 ---
 
 ## 📦 Embed on your website
-
-### Iframe (plug & play)
 
 ```html
 <iframe
@@ -62,11 +56,11 @@ NEXT_PUBLIC_SITE_URL=https://miguelacm.es/tools/pdf-compress
 
 ```html
 <a href="https://miguelacm.es/tools/pdf-compress" target="_blank" rel="noopener">
-  Comprimir PDF gratis por MACM
+  PDF Compress — free tool by MACM
 </a>
 ```
 
-> 💡 The link option generates a real backlink that benefits the project. Recommended if your platform supports custom HTML.
+> 💡 The link option generates a real backlink that benefits the project.
 
 ---
 
@@ -74,11 +68,13 @@ NEXT_PUBLIC_SITE_URL=https://miguelacm.es/tools/pdf-compress
 
 | Technology | Version | Purpose |
 |---|---|---|
-| [Next.js](https://nextjs.org) | 16 | React framework + SSG |
+| [Next.js](https://nextjs.org) | 16 | React framework |
 | [TypeScript](https://www.typescriptlang.org) | 5 | Type safety |
 | [Tailwind CSS](https://tailwindcss.com) | 4 | Styling |
-| [pdf-lib](https://github.com/Hopding/pdf-lib) | 1 | PDF metadata stripping and object stream recompression |
 | [react-icons](https://react-icons.github.io/react-icons/) | 5 | Icons |
+| `pdf-lib` | — | Core logic |
+| `pdfjs-dist` | — | Core logic |
+| `jspdf` | — | Core logic |
 
 ---
 
